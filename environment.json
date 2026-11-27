@@ -1,0 +1,15 @@
+{
+ "executable": "C:\\Python314\\python.exe",
+ "git_commit": "c9e46e9a1881f8b50fc872f845370e59a7ba7a50",
+ "implementation": "CPython",
+ "note": "taken after the confirmatory, sensitivity and display runs on the same machine; the run meta.json files carry no versions",
+ "packages": {
+  "matplotlib": "3.10.8",
+  "numpy": "2.4.2",
+  "pandas": "2.3.3",
+  "pyarrow": "25.0.1"
+ },
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.14.3",
+ "time": "2026-11-26T21:22:49+05:30"
+}

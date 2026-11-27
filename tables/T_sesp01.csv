@@ -1,0 +1,29 @@
+stratum,rule,reader_label,Se1_shipped,Sp1_shipped,Se1_relocated,Sp1_relocated,dSe1,dSe1_lo,dSe1_hi,dSp1,dSp1_lo,dSp1_hi,L_shipped_1
+BRSET-Canon,rule_n,"Refit lower two cuts, carry upper gaps (pre-specified remedy)",0.953,0.126,0.782,0.885,-0.171,-0.255,-0.108,0.759,0.709,0.798,0.460
+BRSET-Canon,rule_t1,Refit lowest cut only (pre-stated variant),0.953,0.126,0.782,0.885,-0.171,-0.255,-0.108,0.759,0.709,0.798,0.460
+BRSET-Canon,refit_free,Refit all four cuts (exploratory),0.953,0.126,0.782,0.885,-0.171,-0.255,-0.108,0.759,0.709,0.798,0.460
+BRSET-Canon,offset1,Common shift of all cuts,0.953,0.126,0.913,0.531,-0.041,-0.085,-0.000,0.405,0.171,0.593,0.460
+BRSET-Canon,affine,Affine score map (exploratory),0.953,0.126,0.885,0.734,-0.068,-0.108,-0.038,0.607,0.483,0.702,0.460
+BRSET-Canon,em_offset,Label-free shift (EM),0.953,0.126,1.000,0.010,0.047,0.026,0.070,-0.116,-0.125,-0.107,0.460
+BRSET-Canon,qmatch,Label-free quantile matching,0.953,0.126,1.000,0.015,0.047,0.026,0.070,-0.112,-0.120,-0.103,0.460
+BRSET-Nikon,rule_n,"Refit lower two cuts, carry upper gaps (pre-specified remedy)",0.997,0.078,0.800,0.906,-0.197,-0.274,-0.125,0.828,0.780,0.863,0.462
+BRSET-Nikon,rule_t1,Refit lowest cut only (pre-stated variant),0.997,0.078,0.800,0.906,-0.197,-0.274,-0.125,0.828,0.780,0.863,0.462
+BRSET-Nikon,refit_free,Refit all four cuts (exploratory),0.997,0.078,0.800,0.906,-0.197,-0.274,-0.125,0.828,0.780,0.863,0.462
+BRSET-Nikon,offset1,Common shift of all cuts,0.997,0.078,0.940,0.506,-0.057,-0.106,-0.023,0.427,0.201,0.663,0.462
+BRSET-Nikon,affine,Affine score map (exploratory),0.997,0.078,0.919,0.708,-0.078,-0.118,-0.042,0.630,0.486,0.733,0.462
+BRSET-Nikon,em_offset,Label-free shift (EM),0.997,0.078,1.000,0.000,0.003,0.000,0.010,-0.078,-0.088,-0.069,0.462
+BRSET-Nikon,qmatch,Label-free quantile matching,0.997,0.078,1.000,0.000,0.003,0.000,0.010,-0.078,-0.087,-0.068,0.462
+mBRSET,rule_n,"Refit lower two cuts, carry upper gaps (pre-specified remedy)",0.782,0.720,0.682,0.862,-0.100,-0.144,-0.058,0.142,0.094,0.184,0.249
+mBRSET,rule_t1,Refit lowest cut only (pre-stated variant),0.782,0.720,0.682,0.862,-0.100,-0.144,-0.058,0.142,0.094,0.184,0.249
+mBRSET,refit_free,Refit all four cuts (exploratory),0.782,0.720,0.682,0.862,-0.100,-0.144,-0.058,0.142,0.094,0.184,0.249
+mBRSET,offset1,Common shift of all cuts,0.782,0.720,0.949,0.296,0.166,0.122,0.210,-0.424,-0.502,-0.321,0.249
+mBRSET,affine,Affine score map (exploratory),0.782,0.720,0.778,0.731,-0.005,-0.032,0.022,0.011,-0.038,0.057,0.249
+mBRSET,em_offset,Label-free shift (EM),0.782,0.720,0.920,0.425,0.137,0.106,0.174,-0.295,-0.315,-0.275,0.249
+mBRSET,qmatch,Label-free quantile matching,0.782,0.720,0.912,0.463,0.130,0.100,0.167,-0.256,-0.276,-0.238,0.249
+DeepDRiD,rule_n,"Refit lower two cuts, carry upper gaps (pre-specified remedy)",0.884,0.621,0.743,0.854,-0.142,-0.192,-0.097,0.233,0.176,0.292,0.247
+DeepDRiD,rule_t1,Refit lowest cut only (pre-stated variant),0.884,0.621,0.743,0.854,-0.142,-0.192,-0.097,0.233,0.176,0.292,0.247
+DeepDRiD,refit_free,Refit all four cuts (exploratory),0.884,0.621,0.743,0.854,-0.142,-0.192,-0.097,0.233,0.176,0.292,0.247
+DeepDRiD,offset1,Common shift of all cuts,0.884,0.621,0.833,0.681,-0.052,-0.106,0.024,0.061,-0.147,0.192,0.247
+DeepDRiD,affine,Affine score map (exploratory),0.884,0.621,0.820,0.740,-0.064,-0.097,-0.030,0.120,0.058,0.180,0.247
+DeepDRiD,em_offset,Label-free shift (EM),0.884,0.621,0.964,0.232,0.080,0.055,0.112,-0.388,-0.434,-0.346,0.247
+DeepDRiD,qmatch,Label-free quantile matching,0.884,0.621,0.959,0.292,0.075,0.051,0.105,-0.329,-0.371,-0.287,0.247

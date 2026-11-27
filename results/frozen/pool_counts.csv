@@ -1,0 +1,5 @@
+stratum,clusters,images,scored_clusters,unscored_clusters,clusters_ge3,clusters_ge4,clusters_ge3_not4
+BRSET-Canon,4145,7948,4145,0,148,122,26
+BRSET-Nikon,2263,4290,2263,0,78,67,11
+mBRSET,970,3665,970,0,72,54,18
+DeepDRiD,377,1508,377,0,107,32,75

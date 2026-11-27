@@ -1,0 +1,10 @@
+{
+ "inputs_sha256": {
+  "runs\\sesp01-2026-11-26\\sesp01.csv": "d97af50afc5d2c05abd3feef346133ad14ba5e3b6856146ca66be38b81614ed7"
+ },
+ "outputs": [
+  "tables/T_sesp01.csv",
+  "tables/T_sesp01.md"
+ ],
+ "label": "display SESP01"
+}

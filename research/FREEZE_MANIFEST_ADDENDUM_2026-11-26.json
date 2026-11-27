@@ -1,0 +1,12 @@
+{
+  "note": "Dated addendum to research/FREEZE_MANIFEST.json (frozen 8a65731, 2026-11-25 18:18 IST). Lists files added after the freeze under a frozen glob. The frozen manifest and its hashes are not changed. Checked by tools/check_freeze_addendum.py. Written by FR-B-S12 on 2026-11-26 23:30 IST (W18; DEVIATIONS_POST row POST-1).",
+  "frozen_manifest_commit": "8a65731",
+  "files": {
+    "tests/test_make_numbers_tex.py": {
+      "md5": "78a109ca125f9222b023fc5fdfba5f57",
+      "added_in": "96200c2",
+      "added_on": "2026-11-26 15:58 IST",
+      "reason": "Test of the post-freeze NUM emitter src/tables/make_numbers_tex.py (paper build only); it reads the ledger and never enters a confirmatory computation."
+    }
+  }
+}
