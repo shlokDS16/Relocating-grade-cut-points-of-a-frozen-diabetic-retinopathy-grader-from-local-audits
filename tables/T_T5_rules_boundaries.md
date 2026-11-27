@@ -39,4 +39,4 @@
 | DeepDRiD | Label-free quantile matching | 0.127 [0.102, 0.149] | -0.182 [-0.224, -0.144] | 0.022 [-0.004, 0.053] | ledger x.deepdrid.b01.qmatch.n100.dL; x.deepdrid.b23.qmatch.n100.dL; x.deepdrid.b34.qmatch.n100.dL |
 | DeepDRiD | Constant majority grade | 0.253 [0.225, 0.280] | 0.169 [0.132, 0.208] | 0.289 [0.215, 0.359] | ledger x.deepdrid.b01.majority.n100.dL; x.deepdrid.b23.majority.n100.dL; x.deepdrid.b34.majority.n100.dL |
 
-Shipped row: balanced error level. Other rows: change in balanced error (rule minus shipped; negative = lower) with nested 95 % interval, n = 100 audited patients. DeepDRiD 3|4 is not powered. Refit lowest cut only keeps the upper cut-points at shipped values (no interval).
+Shipped row: balanced error level. Other rows: change in balanced error (rule minus shipped; negative = lower) with nested 95 % interval, n = 100 audited patients. DeepDRiD 3|4 has a low class count. Refit lowest cut only keeps the upper cut-points at shipped values (no interval).

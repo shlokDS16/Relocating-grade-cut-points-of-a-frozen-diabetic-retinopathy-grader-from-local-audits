@@ -60,12 +60,12 @@ out("T_T1_datasets", ["Stratum or dataset", "Dataset", "Role", "Camera or device
 H = [["Confirmatory", "H1: pre-specified remedy, change in 0|1 balanced error against shipped", "patient cluster", "F1, 4 tests (one per stratum), Holm at 0.05",
       "The remedy lowers 0|1 balanced error beyond zero in a stratum; size read against the 0.05 margin without a test", "PREREG s.6; ledger family F1 (confirmatory)"],
      ["Pre-stated descriptive", "Pre-specified remedy at 2|3 and 3|4 (harm panel); H2 severe under-grading, refit all four cuts minus remedy", "patient cluster",
-      "D-HARM, D-H2; no test, no adjusted p", "Direction and size with nested intervals; 2|3 and 3|4 only where powered (DeepDRiD 3|4 is not)", "PREREG s.3.7, s.6; ledger D-HARM, D-H2 (status exploratory)"],
+      "D-HARM, D-H2; no test, no adjusted p", "Direction and size with nested intervals; 2|3 and 3|4 only where the class count is adequate (DeepDRiD 3|4 has a low class count)", "PREREG s.3.7, s.6; ledger D-HARM, D-H2 (status exploratory)"],
      ["Sensitivity", "S1 and S2 eight graders; S3a equal image weight; S4 no end candidates; S5 alternative under-grading definition; S6 3,000 audit draws; S7 audit from the other camera; S8 audit size 25, 50, 200; S9 lowest cut only at 0|1",
       "patient cluster", "S1 to S9; no adjusted p", "Whether the primary reading holds when one analysis choice changes; S3b not run", "PREREG s.7; ledger families S1 to S9 (sensitivity)"],
      ["Exploratory comparators", "Refit all four cuts, affine score map, common shift, label-free shift, label-free quantile matching, constant majority grade at 0|1, 2|3, 3|4",
       "patient cluster", "X-COMP, D-SEC; no p", "Hypotheses for a later confirmatory study; never a remedy claim", "PREREG s.3.2, s.8; ledger X-COMP, D-SEC"],
-     ["Exploratory associations", "X-MECH (gain against shipped error), X-DISC (discrimination against error left), X-CLIN (grade changes, severe under-grading, QWK)",
+     ["Exploratory associations", "X-MECH (gain against shipped error), X-DISC (discrimination against error left), X-CLIN (grade changes, severe under-grading, quadratic weighted kappa)",
       "grader by stratum cell; patient cluster for X-CLIN", "X-MECH, X-DISC, X-CLIN; no p, cells not independent", "Descriptive association only; no mechanism is identified",
       "ledger X-MECH, X-DISC, X-CLIN; runs/x-headroom-2026-11-25, runs/x-disc-2026-11-26"]]
 out("T_T2_hierarchy", ["Tier", "Analysis", "Unit", "Family and correction", "Permitted claim", "Source"], H,
@@ -101,12 +101,12 @@ for tok, nm, lab in ST:
         kn = "d.%s.%s.rule_n.n100.dL" % (tok, b)
         kf = "x.%s.%s.refit_free.n100.dL" % (tok, b)
         gate = L.s(kn + ".gate_b") if kn + ".gate_b" in L.rows else ""
-        rows.append([lab, bl, f3(L.v("d.%s.%s.shipped.n100.L_shipped" % (tok, b))), ci(kn), ci(kf), gate or "powered",
+        rows.append([lab, bl, f3(L.v("d.%s.%s.shipped.n100.L_shipped" % (tok, b))), ci(kn), ci(kf), {"powered": "adequate class count", "not powered": "low class count"}.get(gate or "powered", gate),
                      "ledger %s, %s, d.%s.%s.shipped.n100.L_shipped" % (kn, kf, tok, b)])
 for tok, nm, lab in ST:
     rows.append([lab, "severe images under-graded", "-", ci("x.%s.severe.rule_n.n100.dU" % tok), ci("x.%s.severe.refit_free.n100.dU" % tok), "",
                  "ledger x.%s.severe.{rule_n,refit_free}.n100.dU" % tok])
-out("T_T4_harm", ["Stratum", "Boundary or outcome", "Shipped balanced error", "Pre-specified remedy: change (95 % interval)", "Refit all four cuts (exploratory): change (95 % interval)", "Power flag", "Source"], rows,
+out("T_T4_harm", ["Stratum", "Boundary or outcome", "Shipped balanced error", "Pre-specified remedy: change (95 % interval)", "Refit all four cuts (exploratory): change (95 % interval)", "Class count", "Source"], rows,
     "Change = rule minus shipped; negative = lower error. The pre-specified remedy is pre-stated descriptive at 2|3 and 3|4; Refit all four cuts is exploratory. Severe rows: change in the share of severe images graded below their true grade.",
     "T4 Harm panel")
 
@@ -124,7 +124,7 @@ for tok, nm, lab in ST:
                 ks.append("x.%s.%s.%s.n100.dL" % (tok, b, r))
         rows.append([lab, LAB[r]] + [(ci(k) if L.has_ci(k) else f3(L.v(k)) + " [no interval]") for k in ks] + ["ledger " + "; ".join(ks)])
 out("T_T5_rules_boundaries", ["Stratum", "Rule", "0|1", "2|3", "3|4", "Source"], rows,
-    "Shipped row: balanced error level. Other rows: change in balanced error (rule minus shipped; negative = lower) with nested 95 % interval, n = 100 audited patients. DeepDRiD 3|4 is not powered. Refit lowest cut only keeps the upper cut-points at shipped values (no interval).",
+    "Shipped row: balanced error level. Other rows: change in balanced error (rule minus shipped; negative = lower) with nested 95 % interval, n = 100 audited patients. DeepDRiD 3|4 has a low class count. Refit lowest cut only keeps the upper cut-points at shipped values (no interval).",
     "T5 All rules by boundary")
 
 # ---------------- T6 sensitivity summary

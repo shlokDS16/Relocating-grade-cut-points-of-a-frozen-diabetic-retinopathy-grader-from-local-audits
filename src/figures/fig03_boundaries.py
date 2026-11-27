@@ -57,7 +57,7 @@ for k, (ax, (b, bl)) in enumerate(zip(axb, BND)):
         gk = "d.%s.%s.rule_n.n100.dL.gate_b" % (tok, b)
         if gk in L.rows and L.s(gk) == "not powered":
             notpow.append((b, tok))
-            ax.text(0.02, y0 + 1.5 * step, "not powered", transform=ax.get_yaxis_transform(), ha="left", va="center",
+            ax.text(0.02, y0 + 1.5 * step, "low class" + chr(10) + "count", transform=ax.get_yaxis_transform(), ha="left", va="center",
                     fontsize=SZ["note"], color=INK2, style="italic")
         if i < 3:
             ax.axhline(y0 - gap / 2, color=GRID, lw=0.7, zorder=0)

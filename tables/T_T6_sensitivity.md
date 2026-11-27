@@ -27,6 +27,6 @@
 | S9 | mBRSET (handheld) | lowest cut only in place of the remedy at 0\|1 | 0\|1 change -0.021, equal to the primary by construction | ledger s9.mbrset.b01.rule_t1.n100.dL |
 | S8 | DeepDRiD | audit size 25, 50, 200 | 0\|1 gain 0.037, 0.042, 0.048; interval excludes 0 at every audit size | ledger s8.deepdrid.b01.rule_n.n{25,50,200}.dL |
 | S9 | DeepDRiD | lowest cut only in place of the remedy at 0\|1 | 0\|1 change -0.046, equal to the primary by construction | ledger s9.deepdrid.b01.rule_t1.n100.dL |
-| S3b | all | patient-level classification by maximum image score | not run (DECISIONS D0019) | research/DECISIONS.md |
+| S3b | all | patient-level classification by maximum image score | not run | research/DECISIONS.md |
 
 All items concern the pre-specified remedy unless stated; no adjusted p. Change = rule minus shipped (negative = lower error); gain = its negative.
