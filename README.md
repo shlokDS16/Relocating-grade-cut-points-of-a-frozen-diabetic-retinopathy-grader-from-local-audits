@@ -1,7 +1,7 @@
 # Relocating grade cut-points of a frozen diabetic retinopathy grader from local audits: a pre-specified three-dataset study
 
 Code, fixed-in-advance analysis plan and aggregate results for the manuscript above (Frontiers in Medicine, Ophthalmology, Original Research).
-Authors: [AUTHORS: pending Shlok]. GitHub: https://github.com/shlokDS16/Relocating-grade-cut-points-of-a-frozen-diabetic-retinopathy-grader-from-local-audits. Zenodo archive: https://doi.org/10.5281/zenodo.24578840. Licence: MIT (see `LICENSE`).
+Authors: Aryan Hundia, Shlok Goenka, Jayashree J (corresponding) and Vijayashree J, School of Computer Science and Engineering, Vellore Institute of Technology, India. GitHub: https://github.com/shlokDS16/Relocating-grade-cut-points-of-a-frozen-diabetic-retinopathy-grader-from-local-audits. Zenodo archive: https://doi.org/10.5281/zenodo.24578840. Licence: MIT (see `LICENSE`).
 
 ## What the study is
 
